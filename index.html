@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Lookup (Supabase)</title>
+    <!-- LOAD SUPABASE CLIENT LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <style>
+        body{
+        margin: 0;
+      min-height: 100vh;
+        background-image: url("office.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    /* Outlined box for each section */
+    .box {
+      width: 100%;
+      max-width: 400px;
+      background-color: #ffffff;
+      border: 2px solid #94a3b8;
+      border-radius: 10px;
+      padding: 20px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .box h2 {
+      margin-top: 0;
+    }
+
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      box-sizing: border-box;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+  </style>
+    </style>
+</head>
+<body>
+<center>
+<p><h1>DATA ENTRY AND PRINTING SIMPLE WEBSITE</h1></p>
+<p><h1>----------------------------------------------------------------------------------</h1></p>
+    <h2>Enter Employee</h2>
+    <input type="number" id="empId" placeholder="Enter Employee ID">
+    <input type="text" id="empname" placeholder="Enter Employee name">
+    <input type="number" id="empsal" step="any" placeholder="Enter Employee salary">
+    <button type="button" onclick="enterEmployee()">Submit</button>
+    <div id="result0" style="margin-top: 10px;"></div>
+
+    <h2>Find Employee</h2>
+    <input type="number" id="searchEmpId" placeholder="Enter Employee ID">
+    <button type="button" onclick="fetchEmployee()">Search</button>
+
+    <div id="result" style="margin-top: 20px;"></div>
+</center>
+    <script src="script.js"></script>
+</body>
+</html>
