@@ -12,7 +12,7 @@ A lightweight, static web application for adding and retrieving employee records
 
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript
 - **Backend / Database:** Supabase (`@supabase/supabase-js` v2)
-- **Hosting:** Vercel
+- **Hosting:** Netlify
 
 ## Project Structure
 
@@ -21,3 +21,4 @@ A lightweight, static web application for adding and retrieving employee records
 ├── script.js         # Supabase connection, insert, and fetch logic
 ├── background.jpg    # Background image asset
 └── README.md         # Project documentation
+Project Link_ [empdataentry.netlify.app](https://empdataentry.netlify.app/)
